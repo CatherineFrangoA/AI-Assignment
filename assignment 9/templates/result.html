@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<main>
+    <h1>Student Details</h1>
+
+    <div class="reply">
+        <p><b>Name:</b> {{ name }}</p>
+        <p><b>Register Number:</b> {{ regno }}</p>
+        <p>{{ action }} is clicked</p>
+    </div>
+
+    <p><a href="/">Go Back</a></p>
+</main>
+
+</body>
+</html>
